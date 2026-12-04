@@ -8,7 +8,7 @@ namespace EmployeesManagement.Data
     public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options): base(options)
     {
     }
-    pubic DbSet<Employee> Employee { get; set; }
-    pubic DbSet<Department> Departments { get; set; }
-    }l
+    public DbSet<Employee> Employees { get; set; }
+    public DbSet<Department> Departments { get; set; }
+    }
 }
