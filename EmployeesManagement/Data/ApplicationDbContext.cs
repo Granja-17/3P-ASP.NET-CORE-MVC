@@ -10,5 +10,7 @@ namespace EmployeesManagement.Data
     }
     public DbSet<Employee> Employees { get; set; }
     public DbSet<Department> Departments { get; set; }
+    public DbSet<Department> Services { get; set; }
+    public DbSet<Department> Cargos { get; set; }
     }
 }

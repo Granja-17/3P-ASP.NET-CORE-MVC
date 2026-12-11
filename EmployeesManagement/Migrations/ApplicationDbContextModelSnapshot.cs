@@ -45,7 +45,7 @@ namespace EmployeesManagement.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Departments");
+                    b.ToTable("Department");
                 });
 
             modelBuilder.Entity("EmployeesManagement.Models.Employee", b =>
